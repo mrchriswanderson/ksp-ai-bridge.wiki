@@ -1,6 +1,6 @@
 # ksp_fly
 
-*Fly aircraft* · area: Autopilots. Made from the tool code of release `r3` (commit `d82e8f5`): this is the text the AI reads. [All tools](Tool-reference)
+*Fly aircraft* · area: Autopilots. Made from the tool code of release `r3` (commit `40a31d5`): this is the text the AI reads. [All tools](Tool-reference)
 
 ## What it does
 

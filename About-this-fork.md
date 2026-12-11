@@ -73,7 +73,7 @@ Every place where the fork changed upstream's code carries a comment that starts
 
 To list them: `git grep -n "FORK:"` in a clone (or your editor's search). To see every change at once: `git diff 1e730cd origin/r3 -- src mcp`.
 
-In the code of this release (branch `r3`, commit `d82e8f5`): **378 FORK markers in 55 files** (earlier, without a release in the marker: 378).
+In the code of this release (branch `r3`, commit `40a31d5`): **378 FORK markers in 55 files** (earlier, without a release in the marker: 378).
 
 ## This wiki compared with upstream's
 

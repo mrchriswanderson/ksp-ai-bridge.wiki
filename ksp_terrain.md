@@ -1,6 +1,6 @@
 # ksp_terrain
 
-*Terrain at a spot* · area: Telemetry · reads only, changes nothing. Made from the tool code of release `r3` (commit `d82e8f5`): this is the text the AI reads. [All tools](Tool-reference)
+*Terrain at a spot* · area: Telemetry · reads only, changes nothing. Made from the tool code of release `r3` (commit `40a31d5`): this is the text the AI reads. [All tools](Tool-reference)
 
 ## What it does
 

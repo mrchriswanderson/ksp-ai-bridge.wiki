@@ -55,7 +55,7 @@ Then start KSP, open a new Claude session in this folder, approve the `ksp` serv
 * [Tools and autopilots](Tools-and-autopilots)
 * [Describing a craft](Describing-a-craft)
 * [Structure and strain](Structure-and-strain)
-* [The air and the radio](The-air-and-the-radio)
+* [The air](The-air) and [The radio](The-radio)
 * [Jobs longer than one tool call](Jobs-longer-than-one-tool-call)
 * [Playing a career](Playing-a-career)
 * [Realtime AI and AI Freeze](Realtime-AI-and-AI-Freeze)

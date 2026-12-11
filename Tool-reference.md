@@ -1,6 +1,6 @@
 # Tool reference
 
-Every tool the AI can call, made from the tool code of release `r3` (commit `d82e8f5`) when this wiki is published, so it always matches the release. Each page is the text the AI reads: what the tool does and each of its parameters. [Tools and autopilots](Tools-and-autopilots) groups them by job; [About this fork](About-this-fork) says what the fork added.
+Every tool the AI can call, made from the tool code of release `r3` (commit `40a31d5`) when this wiki is published, so it always matches the release. Each page is the text the AI reads: what the tool does and each of its parameters. [Tools and autopilots](Tools-and-autopilots) groups them by job; [About this fork](About-this-fork) says what the fork added.
 
 | Tool | Area | What it does | Origin |
 | --- | --- | --- | --- |

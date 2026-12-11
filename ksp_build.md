@@ -1,6 +1,6 @@
 # ksp_build
 
-*Build craft* · area: Design. Made from the tool code of release `r3` (commit `d82e8f5`): this is the text the AI reads. [All tools](Tool-reference)
+*Build craft* · area: Design. Made from the tool code of release `r3` (commit `40a31d5`): this is the text the AI reads. [All tools](Tool-reference)
 
 ## What it does
 
@@ -26,7 +26,7 @@ Design and assemble a craft, save it and open it in the editor. Returns mass, co
 * [Multiplayer](Multiplayer)
 * [Playing a career](Playing-a-career)
 * [Structure and strain](Structure-and-strain)
-* [The air and the radio](The-air-and-the-radio)
+* [The air](The-air)
 * [The long description](The-long-description)
 * [Tools and autopilots](Tools-and-autopilots)
 * [bridge tools](bridge-tools)

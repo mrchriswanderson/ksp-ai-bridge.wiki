@@ -1,6 +1,6 @@
 # ksp_craft
 
-*Craft files* · area: Design. Made from the tool code of release `r3` (commit `d82e8f5`): this is the text the AI reads. [All tools](Tool-reference)
+*Craft files* · area: Design. Made from the tool code of release `r3` (commit `40a31d5`): this is the text the AI reads. [All tools](Tool-reference)
 
 ## What it does
 
@@ -19,6 +19,5 @@ Work with saved craft. action=info gives stats and the part list of the craft op
 * [Describing a craft](Describing-a-craft)
 * [Multiplayer](Multiplayer)
 * [Playing a career](Playing-a-career)
-* [The air and the radio](The-air-and-the-radio)
 * [Tools and autopilots](Tools-and-autopilots)
 * [bridge tools](bridge-tools)

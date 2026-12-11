@@ -1,6 +1,6 @@
 # ksp_air
 
-*The air on the craft* · area: Telemetry · reads only, changes nothing. Made from the tool code of release `r3` (commit `d82e8f5`): this is the text the AI reads. [All tools](Tool-reference)
+*The air on the craft* · area: Telemetry · reads only, changes nothing. Made from the tool code of release `r3` (commit `40a31d5`): this is the text the AI reads. [All tools](Tool-reference)
 
 ## What it does
 
@@ -15,6 +15,7 @@ What the air is doing to the craft. IN FLIGHT it is measured: speed, Mach number
 ## Where this wiki uses it
 
 * [Home](Home)
+* [The air](The-air)
 * [The air and the radio](The-air-and-the-radio)
 * [The flight recorder](The-flight-recorder)
 * [The long description](The-long-description)

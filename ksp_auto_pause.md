@@ -2,7 +2,7 @@
 
 > **New in this fork:** upstream has no such tool.
 
-*Auto pause* · area: Time and long jobs. Made from the tool code of release `r3` (commit `d82e8f5`): this is the text the AI reads. [All tools](Tool-reference)
+*Auto pause* · area: Time and long jobs. Made from the tool code of release `r3` (commit `40a31d5`): this is the text the AI reads. [All tools](Tool-reference)
 
 ## What it does
 

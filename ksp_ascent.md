@@ -1,6 +1,6 @@
 # ksp_ascent
 
-*Ascent to orbit* · area: Autopilots. Made from the tool code of release `r3` (commit `d82e8f5`): this is the text the AI reads. [All tools](Tool-reference)
+*Ascent to orbit* · area: Autopilots. Made from the tool code of release `r3` (commit `40a31d5`): this is the text the AI reads. [All tools](Tool-reference)
 
 ## What it does
 
@@ -21,6 +21,7 @@ Autopilot: fly from the launch pad (or the surface of any body) to a circular or
 ## Where this wiki uses it
 
 * [Multiplayer](Multiplayer)
+* [The air](The-air)
 * [The long description](The-long-description)
 * [Tools and autopilots](Tools-and-autopilots)
 * [bridge tools](bridge-tools)
