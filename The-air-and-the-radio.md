@@ -1,6 +1,6 @@
 # The air and the radio
 
-Two things the AI could not see before 2026-10-08: what the air is doing to the craft it is flying, and how far the craft's radio reaches. `ksp_air` and `ksp_comms` tell it. Both read only; both work in the editor and in flight.
+Two things the AI could not see before 2026-10-08: what the air is doing to the craft it is flying, and how far the craft's radio reaches. [`ksp_air`](ksp_air) and [`ksp_comms`](ksp_comms) tell it. Both read only; both work in the editor and in flight.
 
 ## The air: `ksp_air`
 
@@ -20,7 +20,7 @@ Where the air is upsetting the craft with more than its wheels and engines can g
 
 Tried on 2026-10-08 on one ascent of the test rocket: at 14.8 km and Mach 1.93 the air pressed with 18 kPa, the nose was 4 degrees off, drag was 11.8 kN (a ninth of the weight), and the air was steadying the craft with 10 kN m against 64 it could steer with; the greatest pressure so far had been 64 kPa at 24 seconds, 5.2 km up. Nothing has been flown to a tumble with it yet.
 
-**In the editor** nothing is moving, so it is the game's own centre-of-lift marker that is asked, for a craft flying nose first: **lift_behind_mass_centre_m** with the tanks full, **with_tanks_empty_m**, and **stable** if both are behind. A craft whose lift is ahead of its mass, or gets ahead of it as the tanks empty, is told so, and the same warning comes back with every `ksp_build` (tried with a rocket given four fins on its pod: "acts 4.37 m AHEAD of the centre of mass"). For an aeroplane `ksp_craft info` has more (lift rating, take-off speed, where the wheels are).
+**In the editor** nothing is moving, so it is the game's own centre-of-lift marker that is asked, for a craft flying nose first: **lift_behind_mass_centre_m** with the tanks full, **with_tanks_empty_m**, and **stable** if both are behind. A craft whose lift is ahead of its mass, or gets ahead of it as the tanks empty, is told so, and the same warning comes back with every [`ksp_build`](ksp_build) (tried with a rocket given four fins on its pod: "acts 4.37 m AHEAD of the centre of mass"). For an aeroplane [`ksp_craft info`](ksp_craft) has more (lift rating, take-off speed, where the wheels are).
 
 ## The radio: `ksp_comms`
 

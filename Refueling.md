@@ -2,7 +2,7 @@
 
 > **New in this fork:** KSP AI Bridge's wiki has no such page. See [About this fork](About-this-fork).
 
-The AI can move liquid fuel, oxidizer, monopropellant, xenon, electric charge and ore between the tanks of the craft it flies, as the game's own In/Out transfer buttons do: `ksp_resources`. Docked to a station or a tanker, a craft is one craft with it, so this is how a craft refuels in orbit, fills a lander for the trip home, or tops up a depot. Upstream's build has none of this.
+The AI can move liquid fuel, oxidizer, monopropellant, xenon, electric charge and ore between the tanks of the craft it flies, as the game's own In/Out transfer buttons do: [`ksp_resources`](ksp_resources). Docked to a station or a tanker, a craft is one craft with it, so this is how a craft refuels in orbit, fills a lander for the trip home, or tops up a depot. Upstream's build has none of this.
 
 ![A station in orbit with a winged craft docked by its nose to the station's fuel pod: one craft of 167 parts](img/refuel-dynawing-docked.jpg)
 
@@ -25,15 +25,15 @@ The AI can move liquid fuel, oxidizer, monopropellant, xenon, electric charge an
 | Parameter | What |
 | --- | --- |
 | `resource` | The resource, or a list such as `["LiquidFuel", "Oxidizer"]`, each moved on its own |
-| `from`, `to` | Parts: ids, names or titles, as `list` or `ksp_vessel_parts` give them; one or a list |
+| `from`, `to` | Parts: ids, names or titles, as `list` or [`ksp_vessel_parts`](ksp_vessel_parts) give them; one or a list |
 | `from_craft`, `to_craft` | Every part of a craft, by its name in `list`'s `crafts` |
 | `amount` | Units of each resource to move; left out, as much as fits (until the receiving tanks are full or the giving ones empty) |
 | `leave` | Kept in the giving tanks: units (`"200"`) or a share of their capacity (`"50%"`), a reserve for the trip home |
 
 * **The game's rate.** Each receiving tank takes at most a twentieth of its capacity per game second: a full tank in 20 seconds at 1x, faster in physics warp. The giving tanks give in step, each its share of what they hold.
 * **The reply** says what will move (`will_move`), about how long it takes (`about_s`, game seconds), the reserve kept, and any tank left out.
-* **It runs by itself.** The AI can do other things meanwhile; a flight event says when it is done ("transfer done: LiquidFuel 1200 from Station Depot to Dynawing") and ends a `ksp_wait`.
-* **It ends early** with `ksp_resources` `stop`, when the player presses Pause AI, when another craft is taken, at a time warp on rails (none starts on rails), or when its tanks leave the craft (an undock). One transfer runs at a time.
+* **It runs by itself.** The AI can do other things meanwhile; a flight event says when it is done ("transfer done: LiquidFuel 1200 from Station Depot to Dynawing") and ends a [`ksp_wait`](ksp_wait).
+* **It ends early** with [`ksp_resources`](ksp_resources) `stop`, when the player presses Pause AI, when another craft is taken, at a time warp on rails (none starts on rails), or when its tanks leave the craft (an undock). One transfer runs at a time.
 
 For example, filling a visitor from a station's depot, keeping half the depot for later, then waiting for it:
 

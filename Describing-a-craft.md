@@ -1,6 +1,6 @@
 # Describing a craft
 
-`ksp_build` takes a parts list. The first part is the root; every other part says what it attaches to.
+[`ksp_build`](ksp_build) takes a parts list. The first part is the root; every other part says what it attaches to.
 
 ```json
 {
@@ -99,7 +99,7 @@ Not tried: a long burn of an engine hung from the interstage nodes, which fires 
 
 ## How it looks
 
-Many parts come in several looks, which the game calls variants: a tank in white, black and white, dark or orange; an engine with its shroud, on a truss mount, or bare. `ksp_part_info` lists a part's, and `ksp_parts` with nothing asked for lists the looks there are across the catalogue and how many parts come in each.
+Many parts come in several looks, which the game calls variants: a tank in white, black and white, dark or orange; an engine with its shroud, on a truss mount, or bare. [`ksp_part_info`](ksp_part_info) lists a part's, and [`ksp_parts`](ksp_parts) with nothing asked for lists the looks there are across the catalogue and how many parts come in each.
 
 ```json
 {
@@ -124,7 +124,7 @@ The AI is also told what makes a craft look right: one diameter down each stack 
 
 ## Parts from mods
 
-The catalogue is whatever the game has loaded, so the parts of any mod you install are in it and are built with exactly like the game's own. Each part says where it is from (`from`: the mod's folder in `GameData`; the game's own parts say `stock`, the two expansions' `Making History` and `Breaking Ground`), `ksp_parts` with nothing asked for counts the parts each has put in, and `mod` narrows a search to one of them.
+The catalogue is whatever the game has loaded, so the parts of any mod you install are in it and are built with exactly like the game's own. Each part says where it is from (`from`: the mod's folder in `GameData`; the game's own parts say `stock`, the two expansions' `Making History` and `Breaking Ground`), [`ksp_parts`](ksp_parts) with nothing asked for counts the parts each has put in, and `mod` narrows a search to one of them.
 
 What that rests on: the builder places parts by their attachment points and sizes as the game reports them, and reads thrust, fuel and the rest from the parts' own modules. **It has not been tried with a mod's parts**: none was installed here (the two expansions' parts, which the game treats the same way, are found and built with). Parts whose shape is made by a mod at run time (procedural tanks and wings, parts switched by B9PartSwitch) will be placed as their unswitched shape. On this install B9PartSwitch is used only by StockWaterfallEffects, for a "Plume" switch on the Mammoth and the Vector (hydrolox, methalox, or one simpler plume) that changes the look of the exhaust and nothing of the part, so nothing is placed wrongly; procedural parts are not installed.
 
@@ -149,4 +149,4 @@ Tried on two craft: one built to draw the first three (it drew all three) and an
 
 ## Where the mass and the money are
 
-`ksp_craft` with `action: info` and `breakdown: true` lists the craft's parts by kind, heaviest first: how many, what they weigh full and empty, what they cost, and each kind's share of the whole. On the test rocket above the two long tanks were 41% of the mass and the two radial decouplers 15% of the cost.
+[`ksp_craft`](ksp_craft) with `action: info` and `breakdown: true` lists the craft's parts by kind, heaviest first: how many, what they weigh full and empty, what they cost, and each kind's share of the whole. On the test rocket above the two long tanks were 41% of the mass and the two radial decouplers 15% of the cost.

@@ -4,8 +4,8 @@
 
 Claude's apps limit how long a single tool call may run (the Claude desktop app's own chat has been reported to cut calls at about a minute; Claude Code, in the same app, ran calls of twenty minutes to the end: see [Limits](Limits)), and a Mun transfer takes longer than that. Three things keep that from mattering:
 
-* **Flight plans.** `ksp_flight_plan` hands the game a list of steps ("launch, reach orbit, transfer, capture, save") and the plugin runs them one after another by itself. Nothing is waiting on a call.
-* **A measured call budget.** The server does not guess the limit. It starts at a safe 45 seconds, tries longer waits when nothing is at stake, notices when the client cancels or abandons a call, and remembers the result per client in `PluginData/mcp_call_limits.json`. `ksp_wait` accepts timeouts up to an hour and simply returns "call again" at the measured budget. `ksp_call_limit` shows or re-measures it. Within a call the server waits in slices of 30 seconds; the reply covers the whole wait (its real and game time, and every event of every slice), not only the last slice.
+* **Flight plans.** [`ksp_flight_plan`](ksp_flight_plan) hands the game a list of steps ("launch, reach orbit, transfer, capture, save") and the plugin runs them one after another by itself. Nothing is waiting on a call.
+* **A measured call budget.** The server does not guess the limit. It starts at a safe 45 seconds, tries longer waits when nothing is at stake, notices when the client cancels or abandons a call, and remembers the result per client in `PluginData/mcp_call_limits.json`. [`ksp_wait`](ksp_wait) accepts timeouts up to an hour and simply returns "call again" at the measured budget. [`ksp_call_limit`](ksp_call_limit) shows or re-measures it. Within a call the server waits in slices of 30 seconds; the reply covers the whole wait (its real and game time, and every event of every slice), not only the last slice.
 * **A raised ceiling where the client allows it.** `setup.sh` (a source checkout) or `install.py` (a download) writes `"timeout": 3600000` for the server in `.mcp.json`, and for clients with a shell there is `python3 mcp/ksp_mcp.py wait '{"sequence_done": true}' 1800`, which blocks in the background until the game reports the condition.
 
 ## What stops a flight plan
@@ -20,10 +20,10 @@ A plan runs its steps one after another and stops at the first that fails: every
 
 ### A step's checks: `require` and `abort_if`
 
-The game checks these in the frame a value crosses its mark, at any warp, while the AI thinks. Their conditions are those of `ksp_wait`, the watched values below included.
+The game checks these in the frame a value crosses its mark, at any warp, while the AI thinks. Their conditions are those of [`ksp_wait`](ksp_wait), the watched values below included.
 
 * **`require: {...}`** on a step is checked once, before the step runs. Every condition in it must hold, or the step fails saying what was asked and what was read (`require dv_left_above 900: dv_left is 640`); `optional` skips it, as any failed step.
-* **`abort_if: {...}`** on a step is checked every frame while the step runs: its command (a warp too), its autopilot program, its `until` and a pause. A plan can have its own `abort_if` beside its `steps`, checked all through every step. Any one condition met is **the safe stop**: the warp to 1x, the running program stopped, the throttle held at 0, the attitude hold kept so the ship keeps pointing where it was. The plan then ends as failed, optional or not. In the frame it fires, a flight event says which step, which condition, the value read and what was done; it ends a running `ksp_wait`, and it is the plan's `error` in `ksp_flight_plan` `status`.
+* **`abort_if: {...}`** on a step is checked every frame while the step runs: its command (a warp too), its autopilot program, its `until` and a pause. A plan can have its own `abort_if` beside its `steps`, checked all through every step. Any one condition met is **the safe stop**: the warp to 1x, the running program stopped, the throttle held at 0, the attitude hold kept so the ship keeps pointing where it was. The plan then ends as failed, optional or not. In the frame it fires, a flight event says which step, which condition, the value read and what was done; it ends a running [`ksp_wait`](ksp_wait), and it is the plan's `error` in [`ksp_flight_plan`](ksp_flight_plan) `status`.
 
 So say where a burn ends before it starts, and check the fuel first:
 
@@ -38,7 +38,7 @@ A plan is never paused for the AI ([Realtime AI and AI Freeze](Realtime-AI-and-A
 
 ## What ends a wait
 
-A `ksp_wait` returns at the first of these, and its `stopped_because` says which:
+A [`ksp_wait`](ksp_wait) returns at the first of these, and its `stopped_because` says which:
 
 * **a condition in `until` is met**, with the value read;
 * **a flight event**, with `stop_on_event` (the default). Among the events: **"no thrust"**, when the throttle is up (as set: the player's or the AI's hold, on rails too) and the lit engines give 0 kN for 3 s, with why (on rails in time warp, where nothing burns; no engine lit; every lit engine flamed out; or none of those), once until the throttle goes to 0 or thrust comes back; and **"flameout"** for each engine that flames out;
@@ -46,11 +46,11 @@ A `ksp_wait` returns at the first of these, and its `stopped_because` says which
 * **the player said something** in the panel;
 * **`timeout_s` passed.**
 
-The reply carries the flight events since the AI's last call, at most 40; **`events_not_shown`** says how many more there were (cut to those 40, or already gone from the game's log of the last 500). `ksp_events` with `since` gives up to 100, with the same count. A command that starts an autopilot program while another runs replaces it, as it always has, and its reply now says so (**`replaced`**). A hold (`ksp_attitude`, a throttle set with `ksp_control`) is not a program: a program started over it takes the craft without a `replaced`.
+The reply carries the flight events since the AI's last call, at most 40; **`events_not_shown`** says how many more there were (cut to those 40, or already gone from the game's log of the last 500). [`ksp_events`](ksp_events) with `since` gives up to 100, with the same count. A command that starts an autopilot program while another runs replaces it, as it always has, and its reply now says so (**`replaced`**). A hold ([`ksp_attitude`](ksp_attitude), a throttle set with [`ksp_control`](ksp_control)) is not a program: a program started over it takes the craft without a `replaced`.
 
 ## Watching values through a wait (since 0.10.0)
 
-An AI is slow beside a rocket and hears nothing between its calls. kRPC's answer for its clients is streams: a value the client asked to watch, sent each tick. The bridge's is `watch` on `ksp_wait`: name the values, and the reply brings back how each went through the wait, not only where it ended:
+An AI is slow beside a rocket and hears nothing between its calls. kRPC's answer for its clients is streams: a value the client asked to watch, sent each tick. The bridge's is `watch` on [`ksp_wait`](ksp_wait): name the values, and the reply brings back how each went through the wait, not only where it ended:
 
 ```
 ksp_wait {"until": {"apoapsis_above": 80000}, "timeout_s": 300, "watch": ["altitude", "apoapsis", "pitch", "dynamic_pressure"]}

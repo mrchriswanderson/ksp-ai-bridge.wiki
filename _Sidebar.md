@@ -1,6 +1,7 @@
 **[KSP AI Bridge](Home)**
 
 * [About this fork](About-this-fork)
+* [Tool reference](Tool-reference)
 
 **Setting up**
 

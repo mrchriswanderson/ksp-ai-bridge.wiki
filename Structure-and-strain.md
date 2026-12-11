@@ -1,6 +1,6 @@
 # Structure and strain
 
-`ksp_structure` tells the AI how well a craft is holding together: measured in flight, estimated in the editor. A short form of the estimate comes back with every `ksp_build`, so the AI sees a weak design before it launches it.
+[`ksp_structure`](ksp_structure) tells the AI how well a craft is holding together: measured in flight, estimated in the editor. A short form of the estimate comes back with every [`ksp_build`](ksp_build), so the AI sees a weak design before it launches it.
 
 ## In flight: measured
 

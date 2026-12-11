@@ -11,20 +11,20 @@ An AI takes seconds to think between its commands, and the game does not wait fo
 
 **AI Freeze never pauses a time warp or a flight plan.** A warp runs on at its rate while the AI thinks, and a flight plan runs unattended by design. So a burn inside a warp is ended by the game, not by a later call: a plan step's `until` on the orbit, or its `abort_if` (the safe stop: the warp to 1x and the throttle to 0, in the frame the mark is crossed; [Jobs longer than one tool call](Jobs-longer-than-one-tool-call#a-steps-checks-require-and-abort_if)). A guard the AI set beforehand may end a warp with Realtime AI on too: it ends the burn, it is not a pause for thinking.
 
-**A burn in warp with nothing set to end it.** When the AI's throttle hold burns in a time warp, with no program or flight plan to end the burn, and the AI thinks past its response time (1.5 s by default), the game acts once: with Realtime AI off it drops the warp to 1x and AI Freeze holds the game until the AI acts; with Realtime AI on it only tells the AI. Either way it is a flight event, with the warp, the throttle, how long the AI had been thinking and the orbit, and it ends the AI's `ksp_wait`.
+**A burn in warp with nothing set to end it.** When the AI's throttle hold burns in a time warp, with no program or flight plan to end the burn, and the AI thinks past its response time (1.5 s by default), the game acts once: with Realtime AI off it drops the warp to 1x and AI Freeze holds the game until the AI acts; with Realtime AI on it only tells the AI. Either way it is a flight event, with the warp, the throttle, how long the AI had been thinking and the orbit, and it ends the AI's [`ksp_wait`](ksp_wait).
 
 **When the game ran on, the AI is told.** The reply to its next tool says how long the game ran on while it thought, why it was not held, and how far the ship went: for example `ran on 6.9 s while the AI thought (time warp)`, or `(a flight plan flies the ship)`. Read that line: the ship is not where it was when the AI last looked.
 
 ## The AI's own say
 
-* **`ksp_time`** pauses the game, or slows it down (0.1 to 1 of normal speed), in flight, until the AI puts it back (or the player presses Esc). To speed time up, `ksp_warp`.
-* **`ksp_auto_pause`** sets, for this flight, how AI Freeze holds the game: whether at all, a full pause or slow motion (`rate`), the time after a command before the hold begins (`response_s`, 0.5 to 15 s), and the longest hold (`cap_s`, 10 to 300 s). Everything goes back to the defaults when the flight ends (leaving flight, a revert, a quickload). When the game holds stays the switch's rule: never on the pad, in a warp or during a flight plan.
+* **[`ksp_time`](ksp_time)** pauses the game, or slows it down (0.1 to 1 of normal speed), in flight, until the AI puts it back (or the player presses Esc). To speed time up, [`ksp_warp`](ksp_warp).
+* **[`ksp_auto_pause`](ksp_auto_pause)** sets, for this flight, how AI Freeze holds the game: whether at all, a full pause or slow motion (`rate`), the time after a command before the hold begins (`response_s`, 0.5 to 15 s), and the longest hold (`cap_s`, 10 to 300 s). Everything goes back to the defaults when the flight ends (leaving flight, a revert, a quickload). When the game holds stays the switch's rule: never on the pad, in a warp or during a flight plan.
 * **With Realtime AI on, both refuse to pause or slow the game**, and say why; putting it back (`pause` false, `speed` 1, `on` false) is always allowed. The player's switch wins.
 
 ## Flying so that pausing is rarely needed
 
 * Plan on the pad, and before each manoeuvre, not during it.
-* Hand any sequence of more than two or three steps to `ksp_flight_plan`: it is never paused, and the AI can read data and plan the next step while it flies.
+* Hand any sequence of more than two or three steps to [`ksp_flight_plan`](ksp_flight_plan): it is never paused, and the AI can read data and plan the next step while it flies.
 * Keep thinking short while one of the AI's holds or programs flies the ship.
 
 ## AI Freeze %
@@ -33,6 +33,6 @@ The panel shows each flight's **AI Freeze %**: the flight's time over the real t
 
 ## The player's controls
 
-* **Pause AI** refuses every further command from the AI until the player presses Resume. A command refused because AI control is paused means: stop, and tell the player. A `ksp_wait` running when it is pressed ends at once, saying so.
-* **Take controls** shows only while the AI's autopilot is engaged (a hold, a program, auto-staging). It first asks **"Take the controls from the AI?"** with Yes and No on a row under the buttons. The panel draws the question, so the AI cannot answer it. Yes stops the autopilot and hands the ship to the player, and a `ksp_wait` running then ends, saying so. (The question has not yet been tried in a flight with a hold engaged.)
+* **Pause AI** refuses every further command from the AI until the player presses Resume. A command refused because AI control is paused means: stop, and tell the player. A [`ksp_wait`](ksp_wait) running when it is pressed ends at once, saying so.
+* **Take controls** shows only while the AI's autopilot is engaged (a hold, a program, auto-staging). It first asks **"Take the controls from the AI?"** with Yes and No on a row under the buttons. The panel draws the question, so the AI cannot answer it. Yes stops the autopilot and hands the ship to the player, and a [`ksp_wait`](ksp_wait) running then ends, saying so. (The question has not yet been tried in a flight with a hold engaged.)
 * **AI Update 20s**, beside Realtime AI, switches never silent on and off ([Talking to the AI](Talking-to-the-AI)).

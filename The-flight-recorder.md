@@ -4,7 +4,7 @@
 
 Every mission of the loaded game is recorded all through its flight: a row of data points every second (by default), every event, and the game's own log lines. It is kept in the save's own folder, `KSP/saves/<save>/AIBridge/`, for the whole game, so a flight can be looked at afterwards, by the AI or the player.
 
-`ksp_flight_data` reads it. It changes nothing in the game.
+[`ksp_flight_data`](ksp_flight_data) reads it. It changes nothing in the game.
 
 | Action | What it gives |
 | --- | --- |
@@ -23,8 +23,8 @@ Four columns at the end of each row, for flying through the air and for re-entry
 
 | Column | What |
 | --- | --- |
-| `aoa_deg` | The angle of attack, as the attitude hold measures it (against the air, the wind taken off): positive with the nose above the airflow, as `ksp_attitude`'s `aoa`. Empty below 12 m/s through the air |
-| `sideslip_deg` | The sideslip, the same way: positive with the airflow coming from the right of the nose, as `ksp_air` gives it. Empty below 12 m/s |
+| `aoa_deg` | The angle of attack, as the attitude hold measures it (against the air, the wind taken off): positive with the nose above the airflow, as [`ksp_attitude`](ksp_attitude)'s `aoa`. Empty below 12 m/s through the air |
+| `sideslip_deg` | The sideslip, the same way: positive with the airflow coming from the right of the nose, as [`ksp_air`](ksp_air) gives it. Empty below 12 m/s |
 | `hold_deg` | The angle the attitude hold is set to: the angle of attack under `angle_of_attack`, the pitch under `pitch_heading`; empty under any other hold, or none. Beside `aoa_deg` or `pitch_deg` it shows how well the hold holds |
 | `rho_kgm3` | The air's density where the craft is, in kg/m³, to 4 significant figures (about 3e-5 near 70 km, written `3.012E-05`); 0 out of the air |
 
