@@ -1,6 +1,6 @@
 # ksp_status
 
-*KSP status* · area: Session · reads only, changes nothing. Made from the tool code of release `r3` (commit `16d58f0`): this is the text the AI reads. [All tools](Tool-reference)
+*KSP status* · area: Session · reads only, changes nothing. Made from the tool code of release `r3` (commit `66d66ca`): this is the text the AI reads. [All tools](Tool-reference)
 
 ## What it does
 
@@ -16,6 +16,7 @@ Start here. Reports whether KSP is running and where the game is: scene (main_me
 
 * [About this fork](About-this-fork)
 * [Home](Home)
+* [Installing](Installing)
 * [Multiplayer](Multiplayer)
 * [The radio](The-radio)
 * [Tools and autopilots](Tools-and-autopilots)

@@ -1,6 +1,6 @@
 # ksp_wait
 
-*Wait* · area: Time and long jobs · reads only, changes nothing. Made from the tool code of release `r3` (commit `16d58f0`): this is the text the AI reads. [All tools](Tool-reference)
+*Wait* · area: Time and long jobs · reads only, changes nothing. Made from the tool code of release `r3` (commit `66d66ca`): this is the text the AI reads. [All tools](Tool-reference)
 
 ## What it does
 

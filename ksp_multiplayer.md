@@ -2,7 +2,7 @@
 
 > **New in this fork:** upstream has no such tool.
 
-*Multiplayer: the server, the other players, their time and the chat* · area: Multiplayer. Made from the tool code of release `r3` (commit `16d58f0`): this is the text the AI reads. [All tools](Tool-reference)
+*Multiplayer: the server, the other players, their time and the chat* · area: Multiplayer. Made from the tool code of release `r3` (commit `66d66ca`): this is the text the AI reads. [All tools](Tool-reference)
 
 ## What it does
 

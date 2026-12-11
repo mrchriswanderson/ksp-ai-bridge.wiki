@@ -2,6 +2,7 @@
 
 * [About this fork](About-this-fork)
 * [Tool reference](Tool-reference)
+* [Releases](Releases)
 
 **Setting up**
 
