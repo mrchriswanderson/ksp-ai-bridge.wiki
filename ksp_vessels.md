@@ -2,7 +2,7 @@
 
 > **Changed in this fork:** parameters added: `crew_ok`, `new_name`, `type`.
 
-*Vessels and targets* · area: Telemetry. Made from the tool code of release `r3` (commit `6c3504c`): this is the text the AI reads. [All tools](Tool-reference)
+*Vessels and targets* · area: Telemetry. Made from the tool code of release `r3` (commit `045909b`): this is the text the AI reads. [All tools](Tool-reference)
 
 ## What it does
 
@@ -21,6 +21,7 @@ Other vessels. action=list shows every vessel in the save with an id, and for ea
 
 ## Where this wiki uses it
 
+* [Jobs longer than one tool call](Jobs-longer-than-one-tool-call)
 * [Multiplayer](Multiplayer)
 * [Tools and autopilots](Tools-and-autopilots)
 * [bridge tools](bridge-tools)

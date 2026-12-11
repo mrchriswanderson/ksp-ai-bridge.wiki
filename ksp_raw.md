@@ -1,6 +1,6 @@
 # ksp_raw
 
-*Raw bridge call* · area: Anything else. Made from the tool code of release `r3` (commit `6c3504c`): this is the text the AI reads. [All tools](Tool-reference)
+*Raw bridge call* · area: Anything else. Made from the tool code of release `r3` (commit `045909b`): this is the text the AI reads. [All tools](Tool-reference)
 
 ## What it does
 
@@ -16,5 +16,6 @@ Escape hatch: call any AI Bridge command directly. method="help" lists every com
 
 ## Where this wiki uses it
 
+* [Jobs longer than one tool call](Jobs-longer-than-one-tool-call)
 * [Tools and autopilots](Tools-and-autopilots)
 * [bridge tools](bridge-tools)

@@ -2,7 +2,7 @@
 
 > **New in this fork:** upstream has no such tool.
 
-*Pause and slow motion* · area: Time and long jobs. Made from the tool code of release `r3` (commit `6c3504c`): this is the text the AI reads. [All tools](Tool-reference)
+*Pause and slow motion* · area: Time and long jobs. Made from the tool code of release `r3` (commit `045909b`): this is the text the AI reads. [All tools](Tool-reference)
 
 ## What it does
 
@@ -19,6 +19,7 @@ Pause the game or slow it down (slow motion), in flight, or put it back. pause=t
 
 * [Multiplayer](Multiplayer)
 * [Realtime AI and AI Freeze](Realtime-AI-and-AI-Freeze)
+* [The flight recorder](The-flight-recorder)
 * [The long description](The-long-description)
 * [Tools and autopilots](Tools-and-autopilots)
 * [bridge tools](bridge-tools)

@@ -1,6 +1,6 @@
 # ksp_bodies
 
-*Celestial bodies* · area: Telemetry · reads only, changes nothing. Made from the tool code of release `r3` (commit `6c3504c`): this is the text the AI reads. [All tools](Tool-reference)
+*Celestial bodies* · area: Telemetry · reads only, changes nothing. Made from the tool code of release `r3` (commit `045909b`): this is the text the AI reads. [All tools](Tool-reference)
 
 ## What it does
 

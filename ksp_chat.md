@@ -1,6 +1,6 @@
 # ksp_chat
 
-*Talk with the player* · area: Talking with you. Made from the tool code of release `r3` (commit `6c3504c`): this is the text the AI reads. [All tools](Tool-reference)
+*Talk with the player* · area: Talking with you. Made from the tool code of release `r3` (commit `045909b`): this is the text the AI reads. [All tools](Tool-reference)
 
 ## What it does
 
@@ -15,6 +15,7 @@ Talk with the player. They can type to you in the game's AI Bridge panel at any 
 
 ## Where this wiki uses it
 
+* [Jobs longer than one tool call](Jobs-longer-than-one-tool-call)
 * [Talking to the AI](Talking-to-the-AI)
 * [Tools and autopilots](Tools-and-autopilots)
 * [bridge tools](bridge-tools)

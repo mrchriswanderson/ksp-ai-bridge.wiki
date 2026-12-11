@@ -2,7 +2,7 @@
 
 > **New in this fork:** upstream has no such tool.
 
-*Multiplayer: the server, the other players, their time and the chat* · area: Multiplayer. Made from the tool code of release `r3` (commit `6c3504c`): this is the text the AI reads. [All tools](Tool-reference)
+*Multiplayer: the server, the other players, their time and the chat* · area: Multiplayer. Made from the tool code of release `r3` (commit `045909b`): this is the text the AI reads. [All tools](Tool-reference)
 
 ## What it does
 
@@ -27,5 +27,6 @@ Multiplayer with LunaMultiplayer (when this game is connected to a server; ksp_s
 ## Where this wiki uses it
 
 * [Multiplayer](Multiplayer)
+* [Talking to the AI](Talking-to-the-AI)
 * [Tools and autopilots](Tools-and-autopilots)
 * [bridge tools](bridge-tools)
