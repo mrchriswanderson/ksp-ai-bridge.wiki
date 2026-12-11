@@ -1,6 +1,6 @@
 # ksp_structure
 
-*Structure and strain* · area: Telemetry · reads only, changes nothing. Made from the tool code of release `r3` (commit `b7a552a`): this is the text the AI reads. [All tools](Tool-reference)
+*Structure and strain* · area: Telemetry · reads only, changes nothing. Made from the tool code of release `r3` (commit `6c3504c`): this is the text the AI reads. [All tools](Tool-reference)
 
 ## What it does
 

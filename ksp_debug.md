@@ -2,7 +2,7 @@
 
 > **New in this fork:** upstream has no such tool.
 
-*Game diagnostics* · area: Session. Made from the tool code of release `r3` (commit `b7a552a`): this is the text the AI reads. [All tools](Tool-reference)
+*Game diagnostics* · area: Session. Made from the tool code of release `r3` (commit `6c3504c`): this is the text the AI reads. [All tools](Tool-reference)
 
 ## What it does
 

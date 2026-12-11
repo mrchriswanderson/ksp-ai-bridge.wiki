@@ -2,7 +2,7 @@
 
 > **Changed in this fork:** parameters added: `window`, `remember`.
 
-*Game UI* · area: Session. Made from the tool code of release `r3` (commit `b7a552a`): this is the text the AI reads. [All tools](Tool-reference)
+*Game UI* · area: Session. Made from the tool code of release `r3` (commit `6c3504c`): this is the text the AI reads. [All tools](Tool-reference)
 
 ## What it does
 
