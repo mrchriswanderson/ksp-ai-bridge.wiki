@@ -1,5 +1,7 @@
 # Bridge tools -- which tool, and where it bites
 
+> **New in this fork:** KSP AI Bridge's wiki has no such page. See [About this fork](About-this-fork).
+
 **What this is.** A map of the `ksp_*` tools by job, and the traps the flights have found, with what to do instead.
 It describes the bridge build in the game now (`20261204190321`; `20261204190322` is the same code). Each tool's own description, which every AI gets
 when it connects, has the details; a finding (F..) is the fork's own number for an upstream issue.

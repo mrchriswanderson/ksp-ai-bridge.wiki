@@ -1,5 +1,7 @@
 # Playing a career
 
+> **New in this fork:** KSP AI Bridge's wiki has no such page. See [About this fork](About-this-fork).
+
 In a career game the AI has more to read than the ship: contracts to fly, research to choose, buildings that limit what can be launched, a crew. Six tools give it what the space centre shows the player. Everything that spends the career's funds, science or reputation is done only on the player's word, with the cost said first.
 
 | Tool | What it gives |

@@ -1,5 +1,7 @@
 # Multiplayer
 
+> **New in this fork:** KSP AI Bridge's wiki has no such page. See [About this fork](About-this-fork).
+
 With [LunaMultiplayer](https://github.com/LunaMultiplayer/LunaMultiplayer) (LMP) installed and the game connected to a server, the AI flies in the shared universe beside the other players, human or AI. Some commands are refused there, because LMP cannot do what they need; each refusal starts "Not supported in multiplayer (LunaMultiplayer, connected to a server)" and says what to do instead. Without LMP, or with LMP installed but not connected, nothing changes. Upstream's build has none of this.
 
 ## What the AI is told

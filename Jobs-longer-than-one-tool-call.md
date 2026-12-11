@@ -1,5 +1,7 @@
 # Jobs longer than one tool call
 
+> **Changed in this fork:** [upstream's page](https://github.com/IshiakiZ/ksp-ai-bridge/wiki/Jobs-longer-than-one-tool-call). See [About this fork](About-this-fork).
+
 Claude's apps limit how long a single tool call may run (the Claude desktop app's own chat has been reported to cut calls at about a minute; Claude Code, in the same app, ran calls of twenty minutes to the end: see [Limits](Limits)), and a Mun transfer takes longer than that. Three things keep that from mattering:
 
 * **Flight plans.** `ksp_flight_plan` hands the game a list of steps ("launch, reach orbit, transfer, capture, save") and the plugin runs them one after another by itself. Nothing is waiting on a call.

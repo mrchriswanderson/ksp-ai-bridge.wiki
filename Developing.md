@@ -1,5 +1,7 @@
 # Developing
 
+> **Changed in this fork:** [upstream's page](https://github.com/IshiakiZ/ksp-ai-bridge/wiki/Developing). See [About this fork](About-this-fork).
+
 ```bash
 ./build.sh check      # compile only (both the release and the development variant)
 ./build.sh dev        # hot-reload build: a running KSP swaps the new code in within a second

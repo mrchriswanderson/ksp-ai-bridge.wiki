@@ -1,5 +1,7 @@
 # Realtime AI and AI Freeze
 
+> **New in this fork:** KSP AI Bridge's wiki has no such page. See [About this fork](About-this-fork).
+
 An AI takes seconds to think between its commands, and the game does not wait for it: a burn runs on, a craft falls. The panel's **Realtime AI** switch says what the game does meanwhile. Each save keeps its own setting; a new save starts with it off. Under LunaMultiplayer the game cannot be held: the switch goes on when the game joins a server and cannot be switched off while connected ([Multiplayer](Multiplayer)).
 
 | | While the AI thinks |

@@ -1,5 +1,7 @@
 # Installing
 
+> **Changed in this fork:** [upstream's page](https://github.com/IshiakiZ/ksp-ai-bridge/wiki/Installing). See [About this fork](About-this-fork).
+
 **From a download** (the plugin is already built; needs KSP 1.12.x and Python 3.8+):
 
 ```bash

@@ -1,5 +1,7 @@
 # KSP AI Bridge: the long description
 
+> **Changed in this fork:** [upstream's page](https://github.com/IshiakiZ/ksp-ai-bridge/wiki/The-long-description). See [About this fork](About-this-fork).
+
 The front page is kept short. This is what it said in full until 2026-10-12, when it was cut down: what the mod does at length, what is good to know, and what was tried on each system. Nothing was lost in the cutting.
 
 A Kerbal Space Program 1 mod that lets an AI design rockets, launch them, fly them and land them for you.

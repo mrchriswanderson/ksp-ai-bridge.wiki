@@ -1,5 +1,7 @@
 # Talking to the AI
 
+> **Changed in this fork:** [upstream's page](https://github.com/IshiakiZ/ksp-ai-bridge/wiki/Talking-to-the-AI). See [About this fork](About-this-fork).
+
 While the AI is flying you can talk to it from inside the game, without going back to the chat window it runs in. The AI Bridge panel has a box to type in and two buttons:
 
 ![The panel with a question and an instruction in it](img/chat-panel.jpg)

@@ -1,18 +1,20 @@
 # Tools and autopilots
 
+> **Changed in this fork:** [upstream's page](https://github.com/IshiakiZ/ksp-ai-bridge/wiki/Tools-and-autopilots). See [About this fork](About-this-fork).
+
 | Area | Tools |
 | --- | --- |
-| Session | `ksp_status`, `ksp_start_game`, `ksp_saves`, `ksp_goto`, `ksp_screenshot`, `ksp_ui`, `ksp_message`, `ksp_debug` (the game's input locks and its log, as its Alt+F12 window shows them: when clicks do nothing, or something fails with no reason given) |
+| Session | `ksp_status`, `ksp_start_game`, `ksp_saves`, `ksp_goto`, `ksp_screenshot`, `ksp_ui`, `ksp_message`, `ksp_debug` (fork) (the game's input locks and its log, as its Alt+F12 window shows them: when clicks do nothing, or something fails with no reason given) |
 | Talking with you | `ksp_chat` (answer what you typed in the game's panel, or wait for you to say something: see [Talking to the AI](Talking-to-the-AI)) |
 | Design | `ksp_parts`, `ksp_part_info`, `ksp_build`, `ksp_craft`, `ksp_launch` (the game's own pre-flight checks first: see [Playing a career](Playing-a-career)) |
-| Career | `ksp_contracts`, `ksp_research`, `ksp_milestones`, `ksp_space_center`, `ksp_crew`, `ksp_science` `archive` (see [Playing a career](Playing-a-career)) |
+| Career | `ksp_contracts` (fork), `ksp_research` (fork), `ksp_milestones` (fork), `ksp_space_center` (fork), `ksp_crew` (fork), `ksp_science` `archive` (see [Playing a career](Playing-a-career)) |
 | Telemetry | `ksp_vessel`, `ksp_vessel_parts`, `ksp_structure` (see [Structure and strain](Structure-and-strain)), `ksp_air` and `ksp_comms` (see [The air and the radio](The-air-and-the-radio)), `ksp_weather`, `ksp_events`, `ksp_bodies`, `ksp_vessels` (`show` opens the Tracking Station on a vessel: it changes the scene; `rename` sets a craft's name and type, as the game's Rename Vessel does), `ksp_terrain`, `ksp_science` |
 | Flying | `ksp_control`, `ksp_attitude` (its `angle_of_attack` mode is a winged craft's re-entry hold: the nose a set angle above the airflow), `ksp_part_action`, `ksp_autopilot` |
-| Refueling | `ksp_resources` (a craft's resources by the craft each part came from, and moving them between its tanks as the game's In/Out buttons do: a tanker docked to a station; see [Refueling](Refueling)) |
+| Refueling | `ksp_resources` (fork) (a craft's resources by the craft each part came from, and moving them between its tanks as the game's In/Out buttons do: a tanker docked to a station; see [Refueling](Refueling)) |
 | Autopilots | `ksp_ascent`, `ksp_plan`, `ksp_node`, `ksp_execute_node`, `ksp_land`, `ksp_dock`, `ksp_fly`, `ksp_drive`, `ksp_eva` |
-| Time and long jobs | `ksp_wait`, `ksp_warp`, `ksp_flight_plan`, `ksp_call_limit`, `ksp_flight_save` (quicksave, quickload, revert, recover), `ksp_time` (pause, slow motion), `ksp_auto_pause` (how AI Freeze holds the game while the AI thinks, for this flight); see also [Realtime AI and AI Freeze](Realtime-AI-and-AI-Freeze) |
-| Multiplayer | `ksp_multiplayer` (with LunaMultiplayer: the server and the players online, each player's time, the Sync button, the server's chat, and the parts the server allows, joining and leaving the server, and no-warp windows; see [Multiplayer](Multiplayer)) |
-| Records | `ksp_flight_data` (every mission recorded all through its flight: see [The flight recorder](The-flight-recorder)) |
+| Time and long jobs | `ksp_wait`, `ksp_warp`, `ksp_flight_plan`, `ksp_call_limit`, `ksp_flight_save` (quicksave, quickload, revert, recover), `ksp_time` (fork) (pause, slow motion), `ksp_auto_pause` (fork) (how AI Freeze holds the game while the AI thinks, for this flight); see also [Realtime AI and AI Freeze](Realtime-AI-and-AI-Freeze) |
+| Multiplayer | `ksp_multiplayer` (fork) (with LunaMultiplayer: the server and the players online, each player's time, the Sync button, the server's chat, and the parts the server allows, joining and leaving the server, and no-warp windows; see [Multiplayer](Multiplayer)) |
+| Records | `ksp_flight_data` (fork) (every mission recorded all through its flight: see [The flight recorder](The-flight-recorder)) |
 | Voice edition | `ksp_voice` (narration on and off, say, listen, settings) |
 | Anything else | `ksp_raw` calls any plugin command; `{"method": "help"}` lists them |
 

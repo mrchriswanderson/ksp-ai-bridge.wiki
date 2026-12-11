@@ -1,5 +1,7 @@
 # AI guides -- for any AI flying with the bridge
 
+> **New in this fork:** KSP AI Bridge's wiki has no such page. See [About this fork](About-this-fork).
+
 **What this is.** Guides for an AI that plays KSP through this bridge: which tool does which job, and the traps the
 flights have found, in general words. They are kept in `wiki/AI-Guides/`, in the fork's wiki, so that the MCP server
 offers one folder, `wiki/`, to any connected AI.

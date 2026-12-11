@@ -1,5 +1,7 @@
 # The flight recorder
 
+> **New in this fork:** KSP AI Bridge's wiki has no such page. See [About this fork](About-this-fork).
+
 Every mission of the loaded game is recorded all through its flight: a row of data points every second (by default), every event, and the game's own log lines. It is kept in the save's own folder, `KSP/saves/<save>/AIBridge/`, for the whole game, so a flight can be looked at afterwards, by the AI or the player.
 
 `ksp_flight_data` reads it. It changes nothing in the game.

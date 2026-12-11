@@ -1,5 +1,7 @@
 # Limits
 
+> **Changed in this fork:** [upstream's page](https://github.com/IshiakiZ/ksp-ai-bridge/wiki/Limits). See [About this fork](About-this-fork).
+
 * Built and tested on KSP 1.12.5 for macOS with both expansions, in a stock install.
 * **Aiming in an atmosphere** needs to start from orbit. With parachutes alone it predicts the drag and has been flown once, with a capsule on Kerbin (252 m off). Where the engine has to do the braking it has been flown on Duna with one lander (43 m); Eve and Laythe, heavier craft and weaker engines are untried.
 * **Thin-air landings** are safe rather than frugal: about 730 m/s on Duna, aimed, for a lander a careful pilot could put down for less.

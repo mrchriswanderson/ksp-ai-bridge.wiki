@@ -1,5 +1,7 @@
 # Refueling
 
+> **New in this fork:** KSP AI Bridge's wiki has no such page. See [About this fork](About-this-fork).
+
 The AI can move liquid fuel, oxidizer, monopropellant, xenon, electric charge and ore between the tanks of the craft it flies, as the game's own In/Out transfer buttons do: `ksp_resources`. Docked to a station or a tanker, a craft is one craft with it, so this is how a craft refuels in orbit, fills a lander for the trip home, or tops up a depot. Upstream's build has none of this.
 
 ![A station in orbit with a winged craft docked by its nose to the station's fuel pod: one craft of 167 parts](img/refuel-dynawing-docked.jpg)
