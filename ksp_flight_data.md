@@ -2,7 +2,7 @@
 
 > **New in this fork:** upstream has no such tool.
 
-*Flight data* · area: Records. Made from the tool code of release `r3` (commit `045909b`): this is the text the AI reads. [All tools](Tool-reference)
+*Flight data* · area: Records. Made from the tool code of release `r3` (commit `16d58f0`): this is the text the AI reads. [All tools](Tool-reference)
 
 ## What it does
 
@@ -27,6 +27,7 @@ The flight recorder: every mission of the loaded game recorded all through its f
 
 ## Where this wiki uses it
 
+* [Realtime AI and AI Freeze](Realtime-AI-and-AI-Freeze)
 * [The flight recorder](The-flight-recorder)
 * [Tools and autopilots](Tools-and-autopilots)
 * [bridge tools](bridge-tools)

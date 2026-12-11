@@ -2,7 +2,7 @@
 
 > **New in this fork:** upstream has no such tool.
 
-*Crew* · area: Career. Made from the tool code of release `r3` (commit `045909b`): this is the text the AI reads. [All tools](Tool-reference)
+*Crew* · area: Career. Made from the tool code of release `r3` (commit `16d58f0`): this is the text the AI reads. [All tools](Tool-reference)
 
 ## What it does
 
@@ -20,6 +20,7 @@ The crew. action=list shows every kerbal on the roster: role, level (0 to 5) and
 
 ## Where this wiki uses it
 
+* [Multiplayer](Multiplayer)
 * [Playing a career](Playing-a-career)
 * [Tools and autopilots](Tools-and-autopilots)
 * [bridge tools](bridge-tools)

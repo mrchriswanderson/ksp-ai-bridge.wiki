@@ -1,6 +1,6 @@
 # ksp_craft
 
-*Craft files* · area: Design. Made from the tool code of release `r3` (commit `045909b`): this is the text the AI reads. [All tools](Tool-reference)
+*Craft files* · area: Design. Made from the tool code of release `r3` (commit `16d58f0`): this is the text the AI reads. [All tools](Tool-reference)
 
 ## What it does
 

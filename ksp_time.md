@@ -2,7 +2,7 @@
 
 > **New in this fork:** upstream has no such tool.
 
-*Pause and slow motion* · area: Time and long jobs. Made from the tool code of release `r3` (commit `045909b`): this is the text the AI reads. [All tools](Tool-reference)
+*Pause and slow motion* · area: Time and long jobs. Made from the tool code of release `r3` (commit `16d58f0`): this is the text the AI reads. [All tools](Tool-reference)
 
 ## What it does
 
