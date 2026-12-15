@@ -1,6 +1,6 @@
 # ksp_screenshot
 
-*Screenshot* · area: Session · reads only, changes nothing. Made from the tool code of release `r3` (commit `66d66ca`): this is the text the AI reads. [All tools](Tool-reference)
+*Screenshot* · area: Session · reads only, changes nothing. Made from the tool code of release `r3` (commit `d0d8d88`): this is the text the AI reads. [All tools](Tool-reference)
 
 ## What it does
 

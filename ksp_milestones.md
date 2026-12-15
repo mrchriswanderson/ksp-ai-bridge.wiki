@@ -2,7 +2,7 @@
 
 > **New in this fork:** upstream has no such tool.
 
-*World firsts* · area: Career · reads only, changes nothing. Made from the tool code of release `r3` (commit `66d66ca`): this is the text the AI reads. [All tools](Tool-reference)
+*World firsts* · area: Career · reads only, changes nothing. Made from the tool code of release `r3` (commit `d0d8d88`): this is the text the AI reads. [All tools](Tool-reference)
 
 ## What it does
 
